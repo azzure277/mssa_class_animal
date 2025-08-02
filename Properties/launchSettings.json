@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "mssa_class_animal": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
